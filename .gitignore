@@ -1,0 +1,35 @@
+# Deno cache and other system files
+/deno.lock
+/deno.json
+/deno.jsonc
+
+# VS Code settings
+.vscode/
+.history/
+
+# Deno cache folder (only if using `DENO_DIR`)
+/.deno/
+
+# Logs
+*.log
+
+# Test coverage output
+coverage/
+
+# Env files
+.env
+.env.*.local
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Node-related files (in case dev tools pull them in)
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Compiled output (if any)
+dist/
+build/
