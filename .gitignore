@@ -16,6 +16,8 @@
 # Test coverage output
 coverage/
 
+THOUGHTS.md
+
 # Env files
 .env
 .env.*.local
